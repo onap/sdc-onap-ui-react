@@ -107,7 +107,7 @@ jobs:
       # out of sync, and the lock's darwin-only fsevents entry breaks it); use
       # `npm install`, matching build-nodejs.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10"
       # Create the authenticated .npmrc before the build. This action runs a
@@ -191,7 +191,7 @@ jobs:
       # Pinned to Node 10 for the same npm-6-honors-scoped-_auth and
       # node-sass@4.9.2 reasons as the snapshot job above.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10"
       # Create the authenticated .npmrc before the build. This action runs a
