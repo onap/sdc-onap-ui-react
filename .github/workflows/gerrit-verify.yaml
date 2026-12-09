@@ -92,7 +92,7 @@ jobs:
       # Node 10. `npm install` (not `npm ci`): package.json and yarn.lock are
       # the committed manifests and there is no package-lock for `npm ci`.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10"
 
@@ -138,7 +138,7 @@ jobs:
       # the repo uses yarn.lock (not package-lock.json), so npm reads no
       # lockfile and there is no darwin-only fsevents entry to conflict.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10"
 
@@ -178,7 +178,7 @@ jobs:
       # eslint@3 runs fine on the pinned Node; --ignore-scripts skips the
       # node-sass native build the linter does not need.
       # yamllint disable-line rule:line-length
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "10"
 
